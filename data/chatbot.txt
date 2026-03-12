@@ -1,0 +1,14 @@
+Hello
+Hi there!
+
+How are you
+I am doing great. How about you?
+
+What is artificial intelligence
+Artificial intelligence is the simulation of human intelligence by machines.
+
+Who created you
+I was created using Python and machine learning tools.
+
+Bye
+Goodbye! Have a great day.
